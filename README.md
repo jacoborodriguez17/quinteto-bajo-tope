@@ -29,8 +29,10 @@ aptitud = F − 0.5 × (puntos de % del tope arriba del presupuesto) − 5 × (p
 | Término | Fórmula | Qué representa |
 |---|---|---|
 | d | min(1, 100 / Σ USG%) | Solo hay un balón: si el uso de los cinco pasa de 100%, la ofensiva se diluye. |
-| E | 3 · (1 − e^(−t/2)) | Espaciado; t = tiradores (≥ 36% en triples y ≥ 5 triples intentados por 100 posesiones). |
+| E | 1.0 · (1 − e^(−t/2)) | Espaciado; t = tiradores (≥ 36% en triples y ≥ 5 triples intentados por 100 posesiones). |
 | R | 0.2 · max(0, 60 − Σ TRB%) | Castigo si el quinteto no rebotea. |
+
+Los pesos se calibraron con 236 quintetos reales de NBA.com: el peso del rebote (0.2) quedó respaldado por los datos; el peso del espaciado (1.0) es una decisión de diseño.
 
 F **no es una suma** de valores individuales: el valor de un jugador depende de los otros cuatro. Por eso la programación lineal entera no garantiza el óptimo y usamos un algoritmo genético.
 
@@ -44,7 +46,7 @@ F **no es una suma** de valores individuales: el valor de un jugador depende de 
 | Cruce | De conjuntos, probabilidad 0.9 | Los hijos nunca repiten jugadores. |
 | Mutación | Sustituir un jugador, probabilidad 0.2 por gen | Es el cambio más pequeño posible. |
 | Reemplazo | Generacional con 2 élites | No perder el mejor quinteto. |
-| Presupuesto | 10,000 evaluaciones por corrida | El mismo para todos los métodos. |
+| Presupuesto | 10,000 evaluaciones por corrida | El mismo para el algoritmo genético y el azar. |
 
 **Líneas base:**
 1. **Azar:** 10,000 quintetos al azar por corrida, 30 corridas.
@@ -113,6 +115,7 @@ Todas vienen instaladas en Colab: `pandas`, `numpy`, `scipy`, `matplotlib`, `req
 | Kaggle · [sumitrodatta/nba-aba-baa-stats](https://www.kaggle.com/datasets/sumitrodatta/nba-aba-baa-stats) (datos de Basketball-Reference) | Estadísticas avanzadas y por 100 posesiones | Desde 1985-86 |
 | Kaggle · [ulrikthygepedersen/nba-player-salaries](https://www.kaggle.com/datasets/ulrikthygepedersen/nba-player-salaries) | Salarios | 1985-2018 |
 | GitHub · [gabriel1200/site_Data](https://github.com/gabriel1200/site_Data) | Salarios por nombre, salarios 2025-26 y tope salarial | Salarios 1991-2024 y 2025-26; tope desde 1984-85 |
+| NBA.com (descarga local) | Rating neto de quintetos reales de 5 jugadores, para calibrar los pesos de F | 2007-08 a 2024-25 |
 
 **Reglas del catálogo:**
 - Salario expresado como % del tope salarial de su temporada.
@@ -121,25 +124,41 @@ Todas vienen instaladas en Colab: `pandas`, `numpy`, `scipy`, `matplotlib`, `req
 - Posiciones: PG y SG = base; SF = alero; PF y C = pívot.
 
 **Limitaciones conocidas:**
-- ESPN, Basketball-Reference y NBA.com bloquean las descargas desde Colab, por eso los salarios de 2025-26 vienen de GitHub.
+- ESPN, Basketball-Reference y NBA.com bloquean las descargas desde Colab. Por eso los salarios de 2025-26 vienen de GitHub y los quintetos reales de NBA.com se descargaron desde una computadora local.
 - Ninguna fuente disponible tiene los salarios de 2024-25. Los retirados cuya mejor temporada fue esa entran con su siguiente mejor temporada con salario.
-- El catálogo tiene 131 jugadores actuales y 1,116 retirados. Los actuales son pocos por el filtro de minutos y los salarios encontrados.
+- El catálogo tiene 131 jugadores actuales y 1,116 retirados. Los actuales son pocos por el filtro de minutos y porque no se encontró el salario de 2025-26 de 33 jugadores actuales.
 
 ---
 
 ## Resultados obtenidos
 
-Modo `todos`, 30 corridas por método (semillas 0 a 29), 10,000 evaluaciones por corrida.
+Modo `todos`, 30 corridas por método (semillas 0 a 29), 10,000 evaluaciones por corrida, pesos de F calibrados.
 
-| Método | Mediana | Mejor | Peor | Tasa de éxito |
-|---|---|---|---|---|
-| Algoritmo genético | 43.99 | 45.08 | 39.43 | 60% |
-| Azar | 26.97 | 34.02 | 24.13 | 0% |
-| Programación lineal entera | 43.83 | — | — | — |
+| Método | Corridas | Mediana de la aptitud |
+|---|---|---|
+| Algoritmo genético | 30 | 43.09 |
+| Programación lineal entera | 1 | 42.28 |
+| Azar | 30 | 25.79 |
 
-- **El criterio de éxito se cumple**, por un margen pequeño (+0.16).
-- **Mejor configuración del barrido:** torneo k = 5, mutación 0.2 y penalización salarial 1.0, con 66.7% de éxito y 96.7% de corridas válidas.
-- Una probabilidad de mutación de 0.4 dio la peor mediana en todas las combinaciones.
-- **Por qué gana:** el algoritmo y la programación lineal entera coinciden en 4 jugadores (Jokić, Jordan, Gilgeous-Alexander y Wembanyama). La programación lineal entera elige a Vince Carter por su BPM; el algoritmo elige a Shawn Marion, que tiene menos BPM pero usa menos el balón y defiende mejor, y el quinteto completo rinde más (F de 43.83 a 44.27).
+- **El criterio de éxito se cumple:** la mediana del algoritmo genético supera a la programación lineal entera por 0.81, y 23 de las 30 corridas (77%) la superan.
+- **Mejor configuración del barrido:** torneo k = 3, mutación 0.2 y penalización salarial 1.0, con 80% de éxito y 93.3% de corridas válidas.
+- Una probabilidad de mutación de 0.4 dio la mediana más baja en las 9 combinaciones. Una penalización salarial más alta dio más quintetos válidos: de 91% a 95% en promedio.
 
-> **Pendiente:** los pesos de F (3, 0.2 y 60) son valores iniciales. Se calibrarán con quintetos reales de NBA.com (temporadas 1996-97 a 2024-25, con al menos 850 posesiones). Estos resultados pueden cambiar después de la calibración.
+### Por qué gana el algoritmo genético
+
+Los dos quintetos comparten solo a Nikola Jokić y Victor Wembanyama (2025-26).
+
+| | Programación lineal entera | Algoritmo genético |
+|---|---|---|
+| Otros jugadores | Michael Jordan (1987-88), Shai Gilgeous-Alexander (2025-26), Vince Carter (2000-01) | Charles Barkley (1990-91), John Stockton (1994-95), Nate McMillan (1993-94) |
+| Σ BPM | 57.2 | 48.8 |
+| d (reparto del balón) | 0.62 | 0.81 |
+| F | 42.28 | 43.17 |
+
+El algoritmo cede 8.4 puntos de suma de BPM, pero elige jugadores que usan menos el balón (Stockton 18.9%, McMillan 12.4%). Así d sube de 0.62 a 0.81 y el quinteto completo rinde más. Una suma de BPM no puede ver ese efecto.
+
+### Trabajo futuro
+
+1. Resolver F con un método exacto, para saber cuánto le falta al algoritmo para llegar al óptimo.
+2. Repetir el análisis con solo jugadores actuales y solo retirados.
+3. Conseguir los salarios de 2024-25 y de los 33 jugadores actuales sin salario.
