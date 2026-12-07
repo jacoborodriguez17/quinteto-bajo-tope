@@ -1,0 +1,238 @@
+temporada,equipo,minutos,posesiones,net_rating,jugador_1,jugador_2,jugador_3,jugador_4,jugador_5
+2008,NOH,1210.0,2336,11.1,Peja Stojakovic,Morris Peterson,Tyson Chandler,David West,Chris Paul
+2008,BOS,1073.0,2078,19.4,Kevin Garnett,Ray Allen,Paul Pierce,Kendrick Perkins,Rajon Rondo
+2008,DET,1139.0,2049,11.9,Antonio McDyess,Rasheed Wallace,Chauncey Billups,Richard Hamilton,Tayshaun Prince
+2008,DEN,924.0,1950,2.2,Allen Iverson,Marcus Camby,Anthony Carter,Kenyon Martin,Carmelo Anthony
+2008,UTA,975.0,1942,4.6,Andrei Kirilenko,Mehmet Okur,Carlos Boozer,Deron Williams,Ronnie Brewer
+2008,PHI,871.0,1632,0.6,Andre Miller,Samuel Dalembert,Reggie Evans,Willie Green,Andre Iguodala
+2008,ORL,674.0,1405,2.4,Rashard Lewis,Hedo Turkoglu,Keith Bogans,Dwight Howard,Jameer Nelson
+2008,WAS,737.0,1395,1.2,Antonio Daniels,Antawn Jamison,DeShawn Stevenson,Brendan Haywood,Caron Butler
+2008,GSW,512.0,1088,14.1,Stephen Jackson,Al Harrington,Baron Davis,Andris Biedrins,Monta Ellis
+2008,POR,571.0,1055,1.3,Joel Przybilla,Steve Blake,Martell Webster,LaMarcus Aldridge,Brandon Roy
+2008,ATL,542.0,1044,1.6,Anthony Johnson,Joe Johnson,Josh Smith,Marvin Williams,Al Horford
+2008,TOR,556.0,1031,9.5,Anthony Parker,Chris Bosh,Jose Calderon,Jamario Moon,Andrea Bargnani
+2008,CHA,495.0,960,-4.1,Jeff McInnis,Jason Richardson,Gerald Wallace,Emeka Okafor,Raymond Felton
+2008,MIL,499.0,937,-2.7,Desmond Mason,Michael Redd,Mo Williams,Andrew Bogut,Yi Jianlian
+2008,ORL,471.0,922,11.0,Rashard Lewis,Hedo Turkoglu,Maurice Evans,Dwight Howard,Jameer Nelson
+2008,PHX,423.0,894,16.6,Grant Hill,Steve Nash,Shawn Marion,Raja Bell,Amar'e Stoudemire
+2008,ATL,445.0,870,1.5,Mike Bibby,Joe Johnson,Josh Smith,Marvin Williams,Al Horford
+2009,BOS,1075.0,2059,12.7,Kevin Garnett,Ray Allen,Paul Pierce,Kendrick Perkins,Rajon Rondo
+2009,CHA,810.0,1541,8.5,Raja Bell,Gerald Wallace,Boris Diaw,Emeka Okafor,Raymond Felton
+2009,PHI,784.0,1455,6.0,Andre Miller,Samuel Dalembert,Willie Green,Andre Iguodala,Thaddeus Young
+2009,MEM,709.0,1347,-9.1,Rudy Gay,Mike Conley,Marc Gasol,O.J. Mayo,Darrell Arthur
+2009,ATL,568.0,1084,-4.2,Mike Bibby,Joe Johnson,Josh Smith,Marvin Williams,Al Horford
+2009,DEN,540.0,1057,-0.6,Chauncey Billups,Kenyon Martin,Nene,Carmelo Anthony,Dahntay Jones
+2009,SAS,554.0,1053,8.1,Michael Finley,Tim Duncan,Tony Parker,Roger Mason Jr.,Matt Bonner
+2009,HOU,556.0,1045,10.0,Metta World Peace,Shane Battier,Yao Ming,Luis Scola,Aaron Brooks
+2009,POR,561.0,1011,17.9,Joel Przybilla,Steve Blake,LaMarcus Aldridge,Brandon Roy,Nicolas Batum
+2009,LAL,499.0,1011,15.8,Derek Fisher,Kobe Bryant,Lamar Odom,Pau Gasol,Trevor Ariza
+2009,UTA,468.0,922,-1.0,Mehmet Okur,Deron Williams,CJ Miles,Ronnie Brewer,Paul Millsap
+2009,CLE,486.0,919,19.4,Zydrunas Ilgauskas,Ben Wallace,LeBron James,Mo Williams,Delonte West
+2009,LAL,452.0,900,5.3,Derek Fisher,Kobe Bryant,Pau Gasol,Vladimir Radmanovic,Andrew Bynum
+2009,CLE,475.0,892,13.3,Zydrunas Ilgauskas,LeBron James,Mo Williams,Delonte West,Anderson Varejao
+2010,MEM,1475.0,2879,6.5,Zach Randolph,Rudy Gay,Mike Conley,Marc Gasol,O.J. Mayo
+2010,OKC,1309.0,2605,1.4,Nenad Krstic,Thabo Sefolosha,Kevin Durant,Jeff Green,Russell Westbrook
+2010,BOS,1179.0,2301,12.6,Kevin Garnett,Ray Allen,Paul Pierce,Kendrick Perkins,Rajon Rondo
+2010,ATL,1172.0,2211,5.6,Mike Bibby,Joe Johnson,Josh Smith,Marvin Williams,Al Horford
+2010,PHX,829.0,1705,8.3,Grant Hill,Steve Nash,Jason Richardson,Amar'e Stoudemire,Channing Frye
+2010,HOU,824.0,1596,0.0,Shane Battier,Luis Scola,Trevor Ariza,Chuck Hayes,Aaron Brooks
+2010,ORL,773.0,1477,16.5,Vince Carter,Rashard Lewis,Matt Barnes,Dwight Howard,Jameer Nelson
+2010,LAL,669.0,1302,12.4,Derek Fisher,Kobe Bryant,Metta World Peace,Pau Gasol,Andrew Bynum
+2010,DEN,537.0,1087,7.2,Chauncey Billups,Kenyon Martin,Nene,Carmelo Anthony,Arron Afflalo
+2010,NOH,496.0,964,2.9,Peja Stojakovic,Devin Brown,David West,Emeka Okafor,Chris Paul
+2010,PHX,453.0,929,4.0,Grant Hill,Steve Nash,Jason Richardson,Amar'e Stoudemire,Robin Lopez
+2010,CHI,452.0,894,2.5,Kirk Hinrich,Luol Deng,Joakim Noah,Derrick Rose,Taj Gibson
+2010,CHA,454.0,882,-1.3,Stephen Jackson,Nazr Mohammed,Gerald Wallace,Boris Diaw,Raymond Felton
+2010,LAL,432.0,868,3.1,Derek Fisher,Kobe Bryant,Lamar Odom,Metta World Peace,Pau Gasol
+2010,NYK,447.0,863,2.9,Jared Jeffries,Chris Duhon,David Lee,Wilson Chandler,Danilo Gallinari
+2010,IND,426.0,859,2.8,Troy Murphy,Earl Watson,Danny Granger,Brandon Rush,Roy Hibbert
+2011,LAL,953.0,1870,13.8,Derek Fisher,Kobe Bryant,Lamar Odom,Metta World Peace,Pau Gasol
+2011,NOH,883.0,1669,3.5,David West,Emeka Okafor,Trevor Ariza,Chris Paul,Marco Belinelli
+2011,HOU,796.0,1574,10.4,Shane Battier,Luis Scola,Kevin Martin,Chuck Hayes,Kyle Lowry
+2011,PHI,777.0,1489,6.8,Elton Brand,Andre Iguodala,Spencer Hawes,Jrue Holiday,Jodie Meeks
+2011,LAL,762.0,1443,10.4,Derek Fisher,Kobe Bryant,Metta World Peace,Pau Gasol,Andrew Bynum
+2011,UTA,749.0,1437,-2.2,Andrei Kirilenko,Raja Bell,Al Jefferson,Deron Williams,Paul Millsap
+2011,GSW,687.0,1399,-2.6,Andris Biedrins,Dorell Wright,David Lee,Monta Ellis,Stephen Curry
+2011,SAS,688.0,1388,10.7,Tim Duncan,Manu Ginobili,Richard Jefferson,Tony Parker,DeJuan Blair
+2011,ORL,630.0,1188,9.6,Hedo Turkoglu,Jason Richardson,Dwight Howard,Jameer Nelson,Brandon Bass
+2011,NYK,572.0,1187,5.1,Amar'e Stoudemire,Raymond Felton,Wilson Chandler,Danilo Gallinari,Landry Fields
+2011,OKC,542.0,1107,0.0,Nenad Krstic,Thabo Sefolosha,Kevin Durant,Jeff Green,Russell Westbrook
+2011,BOS,515.0,1010,18.5,Kevin Garnett,Ray Allen,Paul Pierce,Rajon Rondo,Glen Davis
+2011,MIN,473.0,954,-2.1,Darko Milicic,Luke Ridnour,Michael Beasley,Kevin Love,Wesley Johnson
+2011,IND,443.0,914,14.0,Mike Dunleavy,Danny Granger,Josh McRoberts,Roy Hibbert,Darren Collison
+2011,POR,452.0,852,1.5,Marcus Camby,Andre Miller,LaMarcus Aldridge,Nicolas Batum,Wesley Matthews
+2012,IND,1000.0,1952,9.7,David West,Danny Granger,Roy Hibbert,Darren Collison,Paul George
+2012,PHX,747.0,1463,14.5,Grant Hill,Steve Nash,Channing Frye,Marcin Gortat,Jared Dudley
+2012,OKC,664.0,1318,6.6,Kendrick Perkins,Thabo Sefolosha,Kevin Durant,Russell Westbrook,Serge Ibaka
+2012,LAC,648.0,1204,7.3,Caron Butler,Chris Paul,Randy Foye,DeAndre Jordan,Blake Griffin
+2012,DET,570.0,1085,-3.2,Tayshaun Prince,Jason Maxiell,Rodney Stuckey,Greg Monroe,Brandon Knight
+2012,MIA,535.0,1064,11.0,LeBron James,Chris Bosh,Dwyane Wade,Joel Anthony,Mario Chalmers
+2012,ORL,530.0,1018,5.7,Hedo Turkoglu,Jason Richardson,Dwight Howard,Jameer Nelson,Ryan Anderson
+2012,MEM,523.0,995,-1.5,Tony Allen,Rudy Gay,Mike Conley,Marc Gasol,Marreese Speights
+2012,LAL,492.0,961,5.9,Derek Fisher,Kobe Bryant,Metta World Peace,Pau Gasol,Andrew Bynum
+2012,HOU,456.0,906,1.2,Samuel Dalembert,Luis Scola,Kevin Martin,Kyle Lowry,Chandler Parsons
+2013,OKC,1307.0,2578,12.2,Kendrick Perkins,Thabo Sefolosha,Kevin Durant,Russell Westbrook,Serge Ibaka
+2013,IND,1218.0,2326,11.7,David West,Roy Hibbert,George Hill,Paul George,Lance Stephenson
+2013,POR,1143.0,2220,-1.6,LaMarcus Aldridge,JJ Hickson,Nicolas Batum,Wesley Matthews,Damian Lillard
+2013,DEN,797.0,1574,7.6,Andre Iguodala,Danilo Gallinari,Kosta Koufos,Ty Lawson,Kenneth Faried
+2013,LAC,701.0,1324,8.2,Caron Butler,Willie Green,Chris Paul,DeAndre Jordan,Blake Griffin
+2013,MIA,688.0,1311,13.2,LeBron James,Chris Bosh,Dwyane Wade,Udonis Haslem,Mario Chalmers
+2013,BKN,640.0,1213,4.8,Joe Johnson,Gerald Wallace,Reggie Evans,Deron Williams,Brook Lopez
+2013,MEM,631.0,1188,9.4,Zach Randolph,Tony Allen,Rudy Gay,Mike Conley,Marc Gasol
+2013,HOU,567.0,1167,-0.4,Omer Asik,James Harden,Patrick Patterson,Jeremy Lin,Chandler Parsons
+2013,SAC,581.0,1164,-6.7,John Salmons,Jason Thompson,Tyreke Evans,DeMarcus Cousins,Isaiah Thomas
+2013,DET,605.0,1146,1.4,Tayshaun Prince,Jason Maxiell,Greg Monroe,Brandon Knight,Kyle Singler
+2013,GSW,517.0,1032,3.2,David Lee,Stephen Curry,Klay Thompson,Harrison Barnes,Festus Ezeli
+2013,MEM,557.0,999,12.4,Zach Randolph,Tayshaun Prince,Tony Allen,Mike Conley,Marc Gasol
+2013,NOH,505.0,974,-0.7,Eric Gordon,Robin Lopez,Al-Farouq Aminu,Greivis Vasquez,Anthony Davis
+2013,PHX,442.0,875,-5.8,Luis Scola,Marcin Gortat,P.J. Tucker,Jared Dudley,Goran Dragic
+2013,UTA,454.0,854,-7.2,Jamaal Tinsley,Al Jefferson,Marvin Williams,Randy Foye,Paul Millsap
+2014,IND,1468.0,2837,9.3,David West,Roy Hibbert,George Hill,Paul George,Lance Stephenson
+2014,POR,1373.0,2762,7.4,LaMarcus Aldridge,Robin Lopez,Nicolas Batum,Wesley Matthews,Damian Lillard
+2014,MIN,1052.0,2227,12.3,Kevin Martin,Corey Brewer,Kevin Love,Nikola Pekovic,Ricky Rubio
+2014,GSW,819.0,1684,15.5,Andre Iguodala,Andrew Bogut,David Lee,Stephen Curry,Klay Thompson
+2014,DAL,845.0,1678,0.5,Dirk Nowitzki,Shawn Marion,Samuel Dalembert,Monta Ellis,Jose Calderon
+2014,TOR,717.0,1390,3.6,Amir Johnson,Kyle Lowry,DeMar DeRozan,Jonas Valanciunas,Terrence Ross
+2014,WAS,691.0,1358,1.8,Trevor Ariza,Marcin Gortat,John Wall,Trevor Booker,Bradley Beal
+2014,PHI,612.0,1299,-11.3,Spencer Hawes,Thaddeus Young,Evan Turner,James Anderson,Michael Carter-Williams
+2014,CHI,681.0,1292,6.6,Mike Dunleavy,Carlos Boozer,Kirk Hinrich,Joakim Noah,Jimmy Butler III
+2014,HOU,620.0,1230,5.9,Dwight Howard,James Harden,Patrick Beverley,Chandler Parsons,Terrence Jones
+2014,UTA,603.0,1168,-1.2,Richard Jefferson,Marvin Williams,Derrick Favors,Gordon Hayward,Trey Burke
+2014,OKC,550.0,1102,6.2,Kendrick Perkins,Thabo Sefolosha,Kevin Durant,Serge Ibaka,Reggie Jackson
+2014,MEM,592.0,1096,8.2,Zach Randolph,Tayshaun Prince,Mike Conley,Marc Gasol,Courtney Lee
+2014,PHX,526.0,1062,0.9,Channing Frye,Gerald Green,P.J. Tucker,Goran Dragic,Miles Plumlee
+2014,DEN,490.0,1029,2.9,Randy Foye,Wilson Chandler,JJ Hickson,Ty Lawson,Kenneth Faried
+2014,DET,496.0,1012,-4.4,Josh Smith,Brandon Jennings,Greg Monroe,Andre Drummond,Kentavious Caldwell-Pope
+2014,WAS,487.0,999,10.7,Nene,Trevor Ariza,Marcin Gortat,John Wall,Bradley Beal
+2014,CHA,526.0,981,11.6,Al Jefferson,Josh McRoberts,Gerald Henderson,Kemba Walker,Michael Kidd-Gilchrist
+2014,DET,461.0,920,-9.5,Josh Smith,Brandon Jennings,Greg Monroe,Kyle Singler,Andre Drummond
+2014,PHX,436.0,865,14.2,Channing Frye,P.J. Tucker,Goran Dragic,Eric Bledsoe,Miles Plumlee
+2014,MIA,430.0,861,6.4,Shane Battier,LeBron James,Chris Bosh,Dwyane Wade,Mario Chalmers
+2015,LAC,1217.0,2438,18.6,Matt Barnes,Chris Paul,JJ Redick,DeAndre Jordan,Blake Griffin
+2015,ATL,915.0,1864,8.5,Kyle Korver,Paul Millsap,Al Horford,Jeff Teague,DeMarre Carroll
+2015,GSW,813.0,1690,20.6,Andrew Bogut,Stephen Curry,Klay Thompson,Harrison Barnes,Draymond Green
+2015,POR,630.0,1259,11.0,LaMarcus Aldridge,Robin Lopez,Nicolas Batum,Wesley Matthews,Damian Lillard
+2015,WAS,597.0,1198,5.5,Paul Pierce,Nene,Marcin Gortat,John Wall,Bradley Beal
+2015,CLE,481.0,980,20.4,LeBron James,JR Smith,Kevin Love,Timofey Mozgov,Kyrie Irving
+2015,DAL,455.0,932,-3.4,Dirk Nowitzki,Tyson Chandler,Monta Ellis,Rajon Rondo,Chandler Parsons
+2015,MEM,460.0,907,7.1,Zach Randolph,Tony Allen,Mike Conley,Marc Gasol,Courtney Lee
+2015,SAC,427.0,864,17.2,Rudy Gay,Jason Thompson,Darren Collison,DeMarcus Cousins,Ben McLemore
+2016,ATL,892.0,1882,3.7,Kyle Korver,Paul Millsap,Al Horford,Jeff Teague,Kent Bazemore
+2016,DET,915.0,1831,3.8,Ersan Ilyasova,Marcus Morris Sr.,Reggie Jackson,Andre Drummond,Kentavious Caldwell-Pope
+2016,OKC,816.0,1648,17.8,Kevin Durant,Russell Westbrook,Serge Ibaka,Andre Roberson,Steven Adams
+2016,BOS,723.0,1466,2.4,Amir Johnson,Avery Bradley,Isaiah Thomas,Jared Sullinger,Jae Crowder
+2016,NYK,735.0,1443,-2.3,Carmelo Anthony,Jose Calderon,Arron Afflalo,Robin Lopez,Kristaps Porziņģis
+2016,SAS,698.0,1372,9.2,Tim Duncan,Tony Parker,LaMarcus Aldridge,Danny Green,Kawhi Leonard
+2016,MIN,648.0,1348,2.2,Ricky Rubio,Gorgui Dieng,Zach LaVine,Andrew Wiggins,Karl-Anthony Towns
+2016,POR,611.0,1220,0.0,Al-Farouq Aminu,Damian Lillard,CJ McCollum,Mason Plumlee,Noah Vonleh
+2016,LAL,572.0,1193,-22.8,Kobe Bryant,Roy Hibbert,Jordan Clarkson,Julius Randle,D'Angelo Russell
+2016,GSW,552.0,1181,13.2,Andrew Bogut,Stephen Curry,Klay Thompson,Harrison Barnes,Draymond Green
+2016,MIL,539.0,1080,-6.5,Greg Monroe,Khris Middleton,Michael Carter-Williams,Giannis Antetokounmpo,Jabari Parker
+2016,IND,452.0,943,4.4,Ian Mahinmi,Monta Ellis,George Hill,Paul George,Myles Turner
+2016,CLE,466.0,915,12.6,LeBron James,JR Smith,Kevin Love,Kyrie Irving,Tristan Thompson
+2016,DET,462.0,914,5.1,Marcus Morris Sr.,Tobias Harris,Reggie Jackson,Andre Drummond,Kentavious Caldwell-Pope
+2017,WAS,1347.0,2771,9.0,Marcin Gortat,John Wall,Markieff Morris,Bradley Beal,Otto Porter Jr.
+2017,LAC,871.0,1746,14.4,Chris Paul,JJ Redick,DeAndre Jordan,Luc Mbah a Moute,Blake Griffin
+2017,MIN,881.0,1745,-1.8,Ricky Rubio,Gorgui Dieng,Zach LaVine,Andrew Wiggins,Karl-Anthony Towns
+2017,CHA,784.0,1579,5.6,Marvin Williams,Nicolas Batum,Kemba Walker,Michael Kidd-Gilchrist,Cody Zeller
+2017,OKC,632.0,1273,5.2,Russell Westbrook,Andre Roberson,Steven Adams,Victor Oladipo,Domantas Sabonis
+2017,IND,603.0,1263,-1.2,Monta Ellis,Thaddeus Young,Jeff Teague,Paul George,Myles Turner
+2017,MIN,596.0,1196,1.2,Brandon Rush,Ricky Rubio,Gorgui Dieng,Andrew Wiggins,Karl-Anthony Towns
+2017,GSW,532.0,1139,23.2,Zaza Pachulia,Kevin Durant,Stephen Curry,Klay Thompson,Draymond Green
+2017,HOU,505.0,1049,18.3,Trevor Ariza,Ryan Anderson,James Harden,Patrick Beverley,Clint Capela
+2017,DET,492.0,992,-8.3,Ish Smith,Marcus Morris Sr.,Tobias Harris,Andre Drummond,Kentavious Caldwell-Pope
+2017,CLE,454.0,936,5.4,LeBron James,JR Smith,Kevin Love,Kyrie Irving,Tristan Thompson
+2017,IND,444.0,896,6.8,CJ Miles,Thaddeus Young,Jeff Teague,Paul George,Myles Turner
+2017,ATL,425.0,880,-4.3,Dwight Howard,Thabo Sefolosha,Paul Millsap,Kent Bazemore,Dennis Schröder
+2017,ORL,410.0,872,3.0,Nikola Vučević,Terrence Ross,Evan Fournier,Elfrid Payton,Aaron Gordon
+2017,BOS,434.0,869,6.9,Amir Johnson,Al Horford,Avery Bradley,Isaiah Thomas,Jae Crowder
+2018,MIN,1131.0,2287,7.8,Jeff Teague,Taj Gibson,Jimmy Butler III,Andrew Wiggins,Karl-Anthony Towns
+2018,CHA,1086.0,2273,2.6,Dwight Howard,Marvin Williams,Nicolas Batum,Kemba Walker,Michael Kidd-Gilchrist
+2018,TOR,801.0,1670,10.0,Kyle Lowry,Serge Ibaka,DeMar DeRozan,Jonas Valanciunas,OG Anunoby
+2018,IND,696.0,1419,2.2,Thaddeus Young,Darren Collison,Bojan Bogdanovic,Victor Oladipo,Myles Turner
+2018,PHI,601.0,1274,20.5,JJ Redick,Robert Covington,Joel Embiid,Dario Saric,Ben Simmons
+2018,MIL,606.0,1241,5.8,Eric Bledsoe,John Henson,Khris Middleton,Tony Snell,Giannis Antetokounmpo
+2018,OKC,539.0,1093,14.6,Carmelo Anthony,Russell Westbrook,Paul George,Andre Roberson,Steven Adams
+2018,POR,535.0,1092,8.4,Evan Turner,Al-Farouq Aminu,Damian Lillard,CJ McCollum,Jusuf Nurkić
+2018,CHI,504.0,1065,-6.9,Robin Lopez,Justin Holiday,Kris Dunn,Denzel Valentine,Lauri Markkanen
+2018,WAS,526.0,1043,8.7,Marcin Gortat,Markieff Morris,Bradley Beal,Tomas Satoransky,Otto Porter Jr.
+2018,WAS,484.0,990,7.1,Marcin Gortat,John Wall,Markieff Morris,Bradley Beal,Otto Porter Jr.
+2018,UTA,456.0,935,12.3,Ricky Rubio,Derrick Favors,Rudy Gobert,Joe Ingles,Donovan Mitchell
+2018,POR,442.0,918,8.5,Al-Farouq Aminu,Damian Lillard,Maurice Harkless,CJ McCollum,Jusuf Nurkić
+2018,GSW,414.0,894,8.5,Zaza Pachulia,Kevin Durant,Stephen Curry,Klay Thompson,Draymond Green
+2018,NOP,408.0,871,-0.1,Rajon Rondo,Jrue Holiday,DeMarcus Cousins,E'Twaun Moore,Anthony Davis
+2019,OKC,919.0,1999,9.2,Russell Westbrook,Paul George,Steven Adams,Jerami Grant,Terrance Ferguson
+2019,ORL,866.0,1793,3.6,D.J. Augustin,Nikola Vučević,Evan Fournier,Aaron Gordon,Jonathan Isaac
+2019,POR,744.0,1569,9.2,Al-Farouq Aminu,Damian Lillard,Maurice Harkless,CJ McCollum,Jusuf Nurkić
+2019,MIL,597.0,1343,5.7,Brook Lopez,Eric Bledsoe,Khris Middleton,Giannis Antetokounmpo,Malcolm Brogdon
+2019,CHA,593.0,1232,8.0,Marvin Williams,Nicolas Batum,Kemba Walker,Jeremy Lamb,Cody Zeller
+2019,TOR,547.0,1149,9.2,Kyle Lowry,Serge Ibaka,Danny Green,Kawhi Leonard,Pascal Siakam
+2019,IND,555.0,1125,5.3,Thaddeus Young,Darren Collison,Bojan Bogdanovic,Victor Oladipo,Myles Turner
+2019,SAC,500.0,1089,1.3,Nemanja Bjelica,Iman Shumpert,Willie Cauley-Stein,Buddy Hield,De'Aaron Fox
+2019,UTA,501.0,1064,5.2,Ricky Rubio,Derrick Favors,Rudy Gobert,Joe Ingles,Donovan Mitchell
+2019,UTA,478.0,1043,12.8,Ricky Rubio,Jae Crowder,Rudy Gobert,Joe Ingles,Donovan Mitchell
+2019,BOS,484.0,1022,5.1,Al Horford,Kyrie Irving,Marcus Morris Sr.,Marcus Smart,Jayson Tatum
+2019,OKC,434.0,990,9.3,Russell Westbrook,Paul George,Dennis Schröder,Steven Adams,Jerami Grant
+2019,MEM,464.0,930,9.2,Mike Conley,Marc Gasol,Garrett Temple,Kyle Anderson,Jaren Jackson Jr.
+2019,DEN,430.0,886,7.8,Paul Millsap,Will Barton,Gary Harris,Nikola Jokić,Jamal Murray
+2019,HOU,420.0,884,7.3,Chris Paul,P.J. Tucker,Eric Gordon,James Harden,Clint Capela
+2019,DAL,402.0,853,-6.0,DeAndre Jordan,Wesley Matthews,Harrison Barnes,Dennis Smith Jr.,Luka Dončić
+2020,DEN,735.0,1508,7.7,Paul Millsap,Will Barton,Gary Harris,Nikola Jokić,Jamal Murray
+2020,CLE,679.0,1440,-8.6,Kevin Love,Tristan Thompson,Cedi Osman,Collin Sexton,Darius Garland
+2020,UTA,570.0,1189,13.7,Bojan Bogdanovic,Rudy Gobert,Joe Ingles,Royce O'Neale,Donovan Mitchell
+2020,SAS,505.0,1046,0.0,LaMarcus Aldridge,DeMar DeRozan,Trey Lyles,Dejounte Murray,Bryn Forbes
+2020,BKN,491.0,1034,-0.1,Garrett Temple,Spencer Dinwiddie,Joe Harris,Taurean Prince,Jarrett Allen
+2020,MIA,488.0,974,13.4,Jimmy Butler III,Meyers Leonard,Bam Adebayo,Duncan Robinson,Kendrick Nunn
+2020,MIL,424.0,972,18.9,Brook Lopez,Wesley Matthews,Eric Bledsoe,Khris Middleton,Giannis Antetokounmpo
+2020,MEM,413.0,880,6.3,Jonas Valanciunas,Jae Crowder,Dillon Brooks,Jaren Jackson Jr.,Ja Morant
+2021,PHX,706.0,1475,4.7,Chris Paul,Jae Crowder,Devin Booker,Mikal Bridges,Deandre Ayton
+2021,PHI,656.0,1384,14.0,Danny Green,Tobias Harris,Seth Curry,Joel Embiid,Ben Simmons
+2021,NOP,610.0,1279,2.0,Eric Bledsoe,Steven Adams,Brandon Ingram,Lonzo Ball,Zion Williamson
+2021,UTA,593.0,1232,10.8,Mike Conley,Bojan Bogdanovic,Rudy Gobert,Royce O'Neale,Donovan Mitchell
+2021,MIL,508.0,1150,8.7,Brook Lopez,Jrue Holiday,Khris Middleton,Giannis Antetokounmpo,Donte DiVincenzo
+2021,NYK,554.0,1124,-4.6,Nerlens Noel,Reggie Bullock Jr.,Elfrid Payton,Julius Randle,RJ Barrett
+2021,MEM,457.0,991,8.7,Jonas Valanciunas,Kyle Anderson,Dillon Brooks,Grayson Allen,Ja Morant
+2021,SAC,425.0,893,7.2,Harrison Barnes,Richaun Holmes,Buddy Hield,De'Aaron Fox,Marvin Bagley III
+2021,SAC,404.0,874,7.6,Harrison Barnes,Richaun Holmes,Buddy Hield,De'Aaron Fox,Tyrese Haliburton
+2022,DEN,761.0,1589,9.5,Jeff Green,Will Barton,Aaron Gordon,Nikola Jokić,Monte Morris
+2022,PHX,754.0,1577,7.4,Chris Paul,Jae Crowder,Devin Booker,Mikal Bridges,Deandre Ayton
+2022,UTA,666.0,1395,6.7,Mike Conley,Bojan Bogdanovic,Rudy Gobert,Royce O'Neale,Donovan Mitchell
+2022,BOS,443.0,911,24.6,Al Horford,Marcus Smart,Jaylen Brown,Jayson Tatum,Robert Williams III
+2022,MIN,439.0,906,12.8,Patrick Beverley,D'Angelo Russell,Karl-Anthony Towns,Jarred Vanderbilt,Anthony Edwards
+2022,NYK,434.0,896,0.0,Alec Burks,Evan Fournier,Julius Randle,Mitchell Robinson,RJ Barrett
+2022,ORL,424.0,887,-1.1,Mo Bamba,Wendell Carter Jr.,Cole Anthony,Franz Wagner,Jalen Suggs
+2022,NYK,428.0,866,-13.8,Kemba Walker,Evan Fournier,Julius Randle,Mitchell Robinson,RJ Barrett
+2023,SAC,900.0,1932,2.2,Harrison Barnes,Domantas Sabonis,De'Aaron Fox,Kevin Huerter,Keegan Murray
+2023,ATL,738.0,1594,5.3,Clint Capela,Dejounte Murray,John Collins,Trae Young,De'Andre Hunter
+2023,DEN,706.0,1491,13.1,Kentavious Caldwell-Pope,Aaron Gordon,Nikola Jokić,Jamal Murray,Michael Porter Jr.
+2023,CHI,591.0,1248,0.4,DeMar DeRozan,Nikola Vučević,Zach LaVine,Patrick Williams,Ayo Dosunmu
+2023,ORL,570.0,1199,1.4,Gary Harris,Markelle Fultz,Wendell Carter Jr.,Franz Wagner,Paolo Banchero
+2023,POR,541.0,1133,-0.5,Damian Lillard,Jerami Grant,Jusuf Nurkić,Josh Hart,Anfernee Simons
+2023,NYK,526.0,1072,6.7,Julius Randle,Jalen Brunson,Mitchell Robinson,RJ Barrett,Quentin Grimes
+2023,PHI,519.0,1043,7.9,P.J. Tucker,James Harden,Tobias Harris,Joel Embiid,De'Anthony Melton
+2023,HOU,440.0,922,-9.3,Kevin Porter Jr.,Jalen Green,KJ Martin,Alperen Sengun,Jabari Smith Jr.
+2023,BOS,432.0,918,12.2,Al Horford,Marcus Smart,Jaylen Brown,Jayson Tatum,Derrick White
+2023,HOU,426.0,890,-11.8,Eric Gordon,Kevin Porter Jr.,Jalen Green,Alperen Sengun,Jabari Smith Jr.
+2023,IND,415.0,859,3.7,Myles Turner,Buddy Hield,Andrew Nembhard,Tyrese Haliburton,Aaron Nesmith
+2024,DEN,958.0,1952,13.6,Kentavious Caldwell-Pope,Aaron Gordon,Nikola Jokić,Jamal Murray,Michael Porter Jr.
+2024,OKC,799.0,1718,10.2,Shai Gilgeous-Alexander,Luguentz Dort,Josh Giddey,Chet Holmgren,Jalen Williams
+2024,HOU,754.0,1570,0.4,Fred VanVleet,Dillon Brooks,Jalen Green,Alperen Sengun,Jabari Smith Jr.
+2024,SAC,669.0,1436,6.1,Harrison Barnes,Domantas Sabonis,De'Aaron Fox,Kevin Huerter,Keegan Murray
+2024,BOS,623.0,1317,11.0,Jrue Holiday,Kristaps Porziņģis,Jaylen Brown,Jayson Tatum,Derrick White
+2024,MIL,599.0,1302,15.1,Brook Lopez,Damian Lillard,Khris Middleton,Giannis Antetokounmpo,Malik Beasley
+2024,MIN,641.0,1300,7.9,Mike Conley,Rudy Gobert,Karl-Anthony Towns,Anthony Edwards,Jaden McDaniels
+2024,WAS,577.0,1249,-1.1,Tyus Jones,Kyle Kuzma,Daniel Gafford,Jordan Poole,Deni Avdija
+2024,LAC,593.0,1170,10.0,James Harden,Paul George,Kawhi Leonard,Ivica Zubac,Terance Mann
+2024,PHX,503.0,1051,11.1,Kevin Durant,Bradley Beal,Jusuf Nurkić,Devin Booker,Grayson Allen
+2024,DEN,444.0,979,5.8,Reggie Jackson,Kentavious Caldwell-Pope,Aaron Gordon,Nikola Jokić,Michael Porter Jr.
+2024,IND,444.0,949,6.4,Myles Turner,Pascal Siakam,Andrew Nembhard,Tyrese Haliburton,Aaron Nesmith
+2024,CHI,433.0,912,-2.8,DeMar DeRozan,Nikola Vučević,Alex Caruso,Coby White,Ayo Dosunmu
+2024,NOP,424.0,909,-1.1,Jonas Valanciunas,CJ McCollum,Brandon Ingram,Zion Williamson,Herbert Jones
+2024,SAS,404.0,872,3.3,Devin Vassell,Tre Jones,Julian Champagnie,Jeremy Sochan,Victor Wembanyama
+2025,NYK,940.0,1939,3.3,Karl-Anthony Towns,OG Anunoby,Josh Hart,Mikal Bridges,Jalen Brunson
+2025,MIN,714.0,1456,3.2,Mike Conley,Rudy Gobert,Julius Randle,Anthony Edwards,Jaden McDaniels
+2025,DET,491.0,1054,6.1,Tobias Harris,Tim Hardaway Jr.,Cade Cunningham,Jalen Duren,Ausar Thompson
+2025,HOU,450.0,948,5.2,Fred VanVleet,Dillon Brooks,Jalen Green,Alperen Sengun,Jabari Smith Jr.
+2025,SAC,431.0,934,0.2,DeMar DeRozan,Domantas Sabonis,De'Aaron Fox,Malik Monk,Keegan Murray
+2025,IND,435.0,918,11.9,Myles Turner,Pascal Siakam,Andrew Nembhard,Tyrese Haliburton,Bennedict Mathurin
+2025,DEN,426.0,917,10.6,Aaron Gordon,Nikola Jokić,Jamal Murray,Michael Porter Jr.,Christian Braun
